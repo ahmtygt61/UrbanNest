@@ -1,0 +1,145 @@
+:root {
+  --primary: #1266f1;
+  --dark: #0f172a;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #64748b;
+  --border: #dbe3ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.main-nav {
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.navbar .nav-link {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.hero-section {
+  min-height: 78vh;
+  padding-top: 100px;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a 40%, #0ea5e9);
+  color: #ffffff;
+}
+
+.page-section {
+  padding-top: 110px;
+  padding-bottom: 60px;
+}
+
+.section-title {
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.info-card,
+.listing-card,
+.form-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.info-card {
+  padding: 1.25rem;
+}
+
+.listing-card {
+  height: 100%;
+  overflow: hidden;
+}
+
+.listing-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.listing-card .card-body {
+  padding: 1.1rem;
+}
+
+.property-meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.price-text {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.hide-listing {
+  display: none !important;
+}
+
+.footer {
+  background: var(--dark);
+  color: #e2e8f0;
+}
+
+.mode-toggle {
+  min-width: 105px;
+}
+
+.calc-result {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  color: #1e3a8a;
+}
+
+body.dark-mode {
+  --bg: #0b1220;
+  --card: #111a2b;
+  --text: #dbe7ff;
+  --muted: #8ea5c8;
+  --border: #26344d;
+  --dark: #f8fafc;
+}
+
+body.dark-mode .section-title {
+  color: #f8fafc;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background: #0b1220;
+  color: #dbe7ff;
+  border-color: #334155;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #8ea5c8;
+}
+
+body.dark-mode .calc-result {
+  background: #0b2a45;
+  border-color: #1d4f7a;
+  color: #cde7ff;
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    min-height: 70vh;
+  }
+}
